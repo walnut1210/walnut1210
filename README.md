@@ -1,17 +1,19 @@
 <!--
   walnut1210 / GitHub Profile README
-  A snapshot of my projects, interests, and ongoing learning.
+  プロジェクト・関心分野・学習の記録
 -->
 
 <div align="center">
 
 # walnut
 
-**Building things, learning by doing.**
+**作りながら学び、学びながら作る。**
 
-Python · JavaScript · Web Development · Automation
+Python · JavaScript · Web開発 · 自動化
 
 [![GitHub](https://img.shields.io/badge/GitHub-walnut1210-181717?style=for-the-badge&logo=github)](https://github.com/walnut1210)
+
+[日本語](README.md) | [English](README.en.md)
 
 </div>
 
@@ -19,35 +21,35 @@ Python · JavaScript · Web Development · Automation
 
 ## About me
 
-Hi, I'm **walnut** — a developer who enjoys turning ideas into working software.
+こんにちは、**walnut** です。
 
-I learn by building projects, experimenting with different technologies, and improving them through debugging and iteration. Most of my work is focused on Python, JavaScript, web applications, and Discord integrations.
+アイデアを実際に動くソフトウェアにすることが好きで、さまざまなプロジェクトを作りながらプログラミングを学んでいます。
 
-I'm particularly interested in how separate components — APIs, bots, databases, and web interfaces — can work together as a reliable system.
+主に Python、JavaScript、Webアプリケーション、Discord Bot の開発に取り組んでいます。API・Bot・データベース・Webインターフェースなど、複数の要素を組み合わせて、一つのシステムとして動かすことに関心があります。
 
-## What I work on
+## 取り組んでいること
 
-- **Discord development** — bots, slash commands, ticket systems, role management, and automation.
-- **Web applications** — building frontends and backends, designing APIs, and integrating OAuth2 authentication.
-- **Automation** — connecting services and reducing repetitive tasks.
-- **Deployment and infrastructure** — experimenting with hosting, serverless platforms, and persistent data storage.
-- **Learning through projects** — exploring new tools and understanding how systems work under the hood.
+- **Discord Bot開発** — Bot、スラッシュコマンド、チケットシステム、ロール管理、自動化
+- **Webアプリケーション開発** — フロントエンド・バックエンド、API設計、OAuth2認証
+- **自動化** — サービス同士の連携や、繰り返し作業の効率化
+- **デプロイ・インフラ** — ホスティング、サーバーレス、データ永続化の検証
+- **プロジェクトを通じた学習** — 新しい技術を試し、仕組みを理解すること
 
-## Featured projects
+## 主なプロジェクト
 
-| Project | Description | Technologies |
+| プロジェクト | 概要 | 使用技術 |
 | --- | --- | --- |
-| [Photo](https://github.com/walnut1210/Photo) | Browser-based time-lapse camera project, with image delivery through Discord and a Cloudflare Workers migration. | JavaScript, Cloudflare Workers, Durable Objects |
-| [Verify-web](https://github.com/walnut1210/Verify-web) | Discord OAuth2 verification web application with a protected job API and SQLite-backed storage. | Node.js, Express, SQLite, OAuth2 |
-| [Verify-bot](https://github.com/walnut1210/Verify-bot) | Companion bot that processes verification jobs from Verify-web and assigns Discord roles. | Node.js, Discord API |
-| [Discord-bot](https://github.com/walnut1210/Discord-bot) | A combined Discord bot with giveaway, ticket, and reaction-role features. | Python, discord.py |
-| [Discord-ticket-bot](https://github.com/walnut1210/Discord-ticket-bot) | A ticket management bot with permission-controlled channels and persistent interactive views. | Python, discord.py |
+| [Photo](https://github.com/walnut1210/Photo) | ブラウザ上で動作するコマ撮りカメラ。Discordへの画像送信やCloudflare Workersへの移行にも取り組んでいます。 | JavaScript, Cloudflare Workers, Durable Objects |
+| [Verify-web](https://github.com/walnut1210/Verify-web) | Discord OAuth2認証を利用した認証用Webアプリケーション。APIとSQLiteによるデータ管理に対応。 | Node.js, Express, SQLite, OAuth2 |
+| [Verify-bot](https://github.com/walnut1210/Verify-bot) | Verify-webから認証処理を受け取り、Discordのロールを付与する連携Bot。 | Node.js, Discord API |
+| [Discord-bot](https://github.com/walnut1210/Discord-bot) | Giveaway、チケット、リアクションロール機能をまとめたDiscord Bot。 | Python, discord.py |
+| [Discord-ticket-bot](https://github.com/walnut1210/Discord-ticket-bot) | 権限に応じたチケットチャンネルの作成・管理に対応したBot。 | Python, discord.py |
 
-More experiments and projects are available in my [repositories](https://github.com/walnut1210?tab=repositories).
+その他のプロジェクトは[リポジトリ一覧](https://github.com/walnut1210?tab=repositories)から確認できます。
 
-## Tech stack
+## 技術スタック
 
-### Languages
+### 言語
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -55,7 +57,7 @@ More experiments and projects are available in my [repositories](https://github.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
 
-### Frameworks and platforms
+### フレームワーク・プラットフォーム
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -64,32 +66,32 @@ More experiments and projects are available in my [repositories](https://github.
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### Tools and data
+### ツール・データベース
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
 
-## Currently learning
+## 学習中のこと
 
-I'm continuously improving my programming fundamentals and exploring better ways to design, build, debug, and deploy software.
+プログラミングの基礎を大切にしながら、設計・実装・デバッグ・デプロイまで、開発に必要な知識を継続して学んでいます。
 
-I value understanding **why something works**, not just getting it to work.
+単に動くコードを書くのではなく、**なぜそのコードが動くのかを理解すること**を重視しています。
 
-## Development philosophy
+## 開発で大切にしていること
 
-- Build practical things, not just demos.
-- Learn through experimentation and debugging.
-- Keep improving code structure and reliability.
-- Treat documentation and maintainability as part of development.
+- デモだけでなく、実際に使えるものを作る
+- 試行錯誤とデバッグから学ぶ
+- コードの構成や信頼性を継続的に改善する
+- ドキュメントや保守性も開発の一部として考える
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile.**
+**プロフィールを見ていただき、ありがとうございます。**
 
-<sub>Built with curiosity and a lot of trial and error.</sub>
+<sub>好奇心と試行錯誤から生まれたプロジェクトを公開しています。</sub>
 
 </div>
